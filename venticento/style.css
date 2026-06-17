@@ -1,0 +1,51 @@
+/*
+Theme Name: Venticento
+Theme URI: https://venticento.example.com
+Author: Venticento
+Author URI: https://venticento.example.com
+Description: Tema WordPress custom per Venticento, online magazine sui giovani artisti di Milano. Costruito in PHP puro + ACF Free, senza page builder. Design editoriale basato su Helvetica Neue.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.5
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: venticento
+Tags: blog, custom-colors, custom-menu, featured-images, translation-ready
+*/
+
+/* ==========================================================================
+   Gli stili completi del tema si trovano in assets/css/main.css
+   Questo file (style.css) è richiesto da WordPress per l'header del tema.
+   Le variabili CSS e gli stili globali sono comunque dichiarati qui sotto
+   come fallback minimo.
+   ========================================================================== */
+
+:root {
+  --color-dark: #2B2B2B;
+  --color-gray: #8A8A8A;
+  --color-light: #BABABA;
+  --color-white: #EFEFEF;
+  --color-true-white: #FFFFFF;
+  --color-black: #000000;
+  --color-hot: #DE763B;
+  --color-sunny: #E0B42D;
+  --color-divider: #D9D9D9;
+
+  --font-main: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-secondary: "Hanken Grotesk", sans-serif;
+
+  --max-width: 1366px;
+  --padding-x: 40px;
+  --radius-sm: 8px;
+  --radius-lg: 12px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  font-size: 16px;
+  line-height: 20px;
+  color: var(--color-black);
+  background: var(--color-true-white);
+}
